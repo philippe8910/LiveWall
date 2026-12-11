@@ -1,8 +1,10 @@
-[简体中文](README.zh-hans.md) | [English](README.en.md) | [日本語](README.ja.md)
+[English](README.en.md) | [日本語](README.ja.md)
 
 # LiveWall — 干净的 macOS 动态壁纸
 
 把任意本地 MP4 / MOV / 图片变成 macOS 桌面壁纸。原生 Swift + AVKit，不是 Electron，没有广告、没有账户、不联网。
+
+![LiveWall 介面](assets/screenshot.png)
 
 ## 功能
 

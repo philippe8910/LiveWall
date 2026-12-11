@@ -1,8 +1,10 @@
-[简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
+[简体中文](README.md) | [English](README.en.md)
 
 # LiveWall — すっきりした macOS のライブ壁紙
 
 ローカルの MP4 / MOV / 画像をそのまま macOS の壁紙に。ネイティブの Swift + AVKit。Electron ではなく、広告なし・アカウントなし・通信なし。
+
+![LiveWall のインターフェース](assets/screenshot.png)
 
 ## 機能
 

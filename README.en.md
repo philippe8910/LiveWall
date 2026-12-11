@@ -1,8 +1,10 @@
-[简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
+[简体中文](README.md) | [日本語](README.ja.md)
 
 # LiveWall — Clean Live Wallpapers for macOS
 
 Turn any local MP4 / MOV / image into a macOS desktop wallpaper. Native Swift + AVKit, not Electron, no ads, no accounts, no network calls.
+
+![LiveWall interface](assets/screenshot.png)
 
 ## Features
 
