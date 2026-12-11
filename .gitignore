@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+build/
+wallpapers/
+*.part
+*.part/*
+Icon/
+tools/

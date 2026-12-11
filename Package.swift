@@ -1,0 +1,14 @@
+// swift-tools-version:5.9
+import PackageDescription
+
+let package = Package(
+    name: "LiveWall",
+    platforms: [.macOS(.v13)],
+    targets: [
+        .executableTarget(
+            name: "LiveWall",
+            path: "Sources/LiveWall",
+            swiftSettings: [.unsafeFlags(["-swift-version", "5"])]
+        )
+    ]
+)
